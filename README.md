@@ -1,5 +1,7 @@
 # IS117 Brand Studio
 
+> **Status (Dec 14, 2026):** BRAND-001 built as **Common Thread**, a plain white tee at a student price, with a modernist storefront, live style guide, SVG logo and two hero explorations. Decisions and evidence: [SPEC.md](SPEC.md) · learning record: [LEARNING.md](LEARNING.md) · scope: [issue #1](https://github.com/ahmet360/is117-brand-studio/issues/1). Learner review and observations are still pending. Not published to GitHub Pages.
+
 **The same white T-shirt can carry very different meanings.** Develop a brand for it with an AI collaborator, then make those decisions visible in a professional website and a live style guide.
 
 This template starts with a working, deliberately neutral storefront. Your audience, name, promise, logo, voice, and visual direction are **not chosen yet**. You make the decisions; the agent helps you explore, build, check, and revise them.
