@@ -6,10 +6,10 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 ## Current stage
 
-- Stage: Baseline ready to try; brand decisions pending.
+- Stage: BRAND-001 kept: merged into `main` via [PR #2](https://github.com/ahmet360/is117-brand-studio/pull/2) on Ahmet's approval.
 - Current feature: `BRAND-001` — first branded storefront and live style guide.
-- Status: Pending learner scope agreement.
-- Next small decision: Confirm the first slice after trying the neutral storefront.
+- Status: Scope agreed in [issue #1](https://github.com/ahmet360/is117-brand-studio/issues/1) (Nov 9, 2026). Built Dec 14, 2026 by Claude at Ahmet's request ("just do the brand studio"), reusing his Common Thread brand from his IS117 T-shirt project.
+- Next small decision: Ahmet confirms or changes the visual direction and records his own reasons and browser observations.
 
 ## Product boundary
 
@@ -19,24 +19,24 @@ The product is the same white T-shirt throughout the comparison. The baseline of
 
 The primary need guides the page. Give the secondary card one contrasting need to check that same page; keep both cards brief.
 
-| Tiny card                             | Primary audience          | Secondary audience        |
-| ------------------------------------- | ------------------------- | ------------------------- |
-| Person in a concrete situation        | Not chosen yet            | Not chosen yet            |
-| Goal or meaning they seek             | Not chosen yet            | Not chosen yet            |
-| Concern before choosing               | Not chosen yet            | Not chosen yet            |
-| What the page should help them decide | Not chosen yet            | Not chosen yet            |
-| Evidence or assumption                | Assumption; not validated | Assumption; not validated |
+| Tiny card                             | Primary audience                                                   | Secondary audience                                             |
+| ------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------- |
+| Person in a concrete situation        | A commuting NJIT student getting dressed for class or a work shift | A student creator who wants a plain blank for their own design |
+| Goal or meaning they seek             | One easy shirt that goes with anything, on a budget                | A clean base to make something of their own                    |
+| Concern before choosing               | Price and whether it is worth it                                   | Whether the shirt is plain enough to customize                 |
+| What the page should help them decide | Size and price, fast                                               | Whether to use it as a blank                                   |
+| Evidence or assumption                | Assumption; not validated                                          | Assumption; not validated                                      |
 
 ## Early brand brief
 
-| Decision                                 | Agreement      |
-| ---------------------------------------- | -------------- |
-| Brand name                               | Not chosen yet |
-| One-sentence promise                     | Not chosen yet |
-| Primary archetype: the brand's character | Not chosen yet |
-| Three voice traits                       | Not chosen yet |
-| One example line in this voice           | Not chosen yet |
-| Learner's predicted audience effect      | Not chosen yet |
+| Decision                                 | Agreement                                                                  |
+| ---------------------------------------- | -------------------------------------------------------------------------- |
+| Brand name                               | Common Thread (Ahmet's existing IS117 brand name)                          |
+| One-sentence promise                     | One plain white tee at a student price, ready to wear or to make your own. |
+| Primary archetype: the brand's character | Everyperson: down to earth, on the visitor's side, no hype                 |
+| Three voice traits                       | Plain, friendly, honest                                                    |
+| One example line in this voice           | "Same shirt for class, a shift, or your own design."                       |
+| Learner's predicted audience effect      | Not yet evidenced                                                          |
 
 ## Visual decision
 
@@ -44,25 +44,25 @@ Compare two small hero previews before building the whole page. Hold the product
 
 A simple original SVG wordmark is enough. Show small-size and one-color presentations; they may use the same asset when it works.
 
-| Item                                              | Agreement or evidence |
-| ------------------------------------------------- | --------------------- |
-| Shared headline / support / action                | Not chosen yet        |
-| Modernist preview, reference, and annotations     | Not chosen yet        |
-| Postmodernist preview, reference, and annotations | Not chosen yet        |
-| Chosen direction and reason                       | Not chosen yet        |
-| Original SVG logo                                 | Not chosen yet        |
-| Monochrome and small-size variants                | Not chosen yet        |
-| Logo review at actual use size                    | Not checked yet       |
-| Shared palette, typography, spacing, and assets   | Not chosen yet        |
+| Item                                              | Agreement or evidence                                                                                                                                                                                                                                       |
+| ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Shared headline / support / action                | "One white tee. Your everyday." / "A plain white T-shirt at a student price. Wear it to class, to work, or as the blank for your own design." / "Choose your size"                                                                                          |
+| Modernist preview, reference, and annotations     | [public/explorations/modernist.html](public/explorations/modernist.html), after Edward McKnight Kauffer, drawing, 1934, V&A E.3770-2004 ([What was Modernism?](https://www.vam.ac.uk/articles/what-was-modernism)); image viewed Dec 14, 2026               |
+| Postmodernist preview, reference, and annotations | [public/explorations/postmodernist.html](public/explorations/postmodernist.html), after Martine Bedin, Super lamp prototype, 1981, V&A M.1-2011 ([What is Postmodernism?](https://www.vam.ac.uk/articles/what-is-postmodernism)); image viewed Dec 14, 2026 |
+| Chosen direction and reason                       | Modernist, applied as an AI proposal for the primary audience (price and action read in order). Ahmet's own choice and reason: not yet evidenced                                                                                                            |
+| Original SVG logo                                 | [public/assets/logo.svg](public/assets/logo.svg): thread loop + "common thread" + running-stitch underline, AI-drafted                                                                                                                                      |
+| Monochrome and small-size variants                | Same one-color file (#121212) at 200px in the header and 140px on the style guide                                                                                                                                                                           |
+| Logo review at actual use size                    | Agent viewed at 200px and 140px in Chrome: loop and stitch readable. Learner review pending                                                                                                                                                                 |
+| Shared palette, typography, spacing, and assets   | `public/styles.css` tokens: paper #f3f0e7, ink #121212, thread #ff7a4d, soft #e5dfcf, muted #55534c; Arial Black display; shared by storefront, style guide and explorations                                                                                |
 
 ## Ethical persuasion
 
 Choose two applications that help the visitor make a voluntary, informed decision. Record their real implementation and mechanism rather than a principle name alone. Required size selection or validation alone does not establish consistency. Do not invent social proof, scarcity, authority, or product facts.
 
-| Principle      | Actual copy or interaction | Visitor benefit / factual support |
-| -------------- | -------------------------- | --------------------------------- |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
+| Principle   | Actual copy or interaction                                                                                               | Visitor benefit / factual support                                                  |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
+| Reciprocity | "Three ways to wear one white tee." section, marked "Free, no purchase needed" (class, work shift, your design)          | Useful styling and DIY tips before any ask; general advice only, no product claims |
+| Unity       | "An NJIT student's class project, made for people who share a campus: commuters, student workers, and student creators." | Shared campus identity; true statement about the project                           |
 
 ## BRAND-001 — first branded storefront and live style guide
 
@@ -82,9 +82,9 @@ Keep when:
 
 Write a short result and link only evidence that exists. A passing browser check is evidence for its assertions, not customer research or proof of full accessibility.
 
-| Spec ID   | Files           | Issue / PR      | Actual checks and observations            |
-| --------- | --------------- | --------------- | ----------------------------------------- |
-| BRAND-001 | Not changed yet | Not created yet | Not run yet; learner observations pending |
+| Spec ID   | Files                                                                                                                                                                                        | Issue / PR                                                                                                                                                                   | Actual checks and observations                                                                                                                                                                                                                                                                                                               |
+| --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| BRAND-001 | `public/index.html`, `public/styleguide.html`, `public/styles.css`, `public/assets/logo.svg`, `public/assets/white-shirt-cutout.svg`, `public/explorations/`, `tests/browser/studio.spec.js` | [issue #1](https://github.com/ahmet360/is117-brand-studio/issues/1); [PR #2](https://github.com/ahmet360/is117-brand-studio/pull/2), merged Dec 14, 2026 on Ahmet's approval | `npm run check` on Dec 14, 2026: Prettier, ESLint, html-validate, Stylelint and server tests pass; 17 Playwright/axe browser tests pass (added: shared logo/stylesheet integration test; explorations added to integrity, axe and 375px checks). Agent viewed all pages in Chrome. Learner browser, keyboard and mobile observations pending |
 
 ## Later
 

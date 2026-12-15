@@ -1,0 +1,246 @@
+/* BRAND-001 hero explorations. Each direction is scoped to its own class so
+   neither changes the other or the storefront. Copy, product, and action are
+   identical in both. */
+
+.x-page {
+  padding-block: var(--space-4);
+}
+
+.x-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 560px;
+  padding: var(--space-5);
+  overflow: hidden;
+}
+
+.x-hero h1 {
+  margin: 0;
+}
+
+.x-copy {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.x-support {
+  max-width: 34ch;
+  font-size: 1.1rem;
+}
+
+.x-price {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+.x-visual {
+  position: relative;
+  z-index: 1;
+  justify-self: center;
+  width: min(100%, 360px);
+}
+
+.x-visual img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+}
+
+/* Modernist: Kauffer, 1934. Flat black geometry, tilted paper, one diagonal. */
+.x-mod {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.x-mod h1 {
+  font-size: clamp(2.6rem, 5vw, 4.6rem);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+.x-mod .x-sheet {
+  position: absolute;
+  inset: 8% 4%;
+  background: var(--color-soft);
+  transform: rotate(-5deg);
+}
+
+.x-mod .x-block {
+  position: absolute;
+  background: var(--color-ink);
+}
+
+.x-mod .x-block-bar {
+  right: -6%;
+  bottom: 18%;
+  width: 70%;
+  height: 22px;
+  transform: rotate(-24deg);
+}
+
+.x-mod .x-block-dot {
+  top: 2%;
+  left: 6%;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+}
+
+.x-mod .x-action {
+  justify-self: start;
+}
+
+/* Postmodernist: Bedin, Super lamp, 1981. A toy quoted as a lamp: navy
+   half-dome, black wheels, mismatched colored sockets. */
+.x-pm {
+  background: #fff8ef;
+  color: #121212;
+}
+
+.x-pm h1 {
+  font-size: clamp(2.6rem, 5vw, 4.6rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.x-pm h1 .x-serif {
+  font-family: georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.x-pm .x-dome {
+  position: absolute;
+  inset: auto 0 14%;
+  height: 58%;
+  border-radius: 999px 999px 0 0;
+  background: #1f2f7a;
+}
+
+.x-pm .x-wheel {
+  position: absolute;
+  bottom: 2%;
+  width: 18%;
+  aspect-ratio: 1;
+  max-width: 100%;
+  border: 10px solid #121212;
+  border-radius: 50%;
+  background: #3b3b3b;
+}
+
+.x-pm .x-wheel-left {
+  left: 10%;
+}
+
+.x-pm .x-wheel-right {
+  right: 10%;
+}
+
+.x-pm .x-bulbs {
+  position: absolute;
+  inset: -2% 0 auto;
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0 4%;
+  list-style: none;
+}
+
+.x-pm .x-bulbs li {
+  width: 34px;
+  height: 34px;
+  border: 3px solid #121212;
+  border-radius: 50%;
+}
+
+.x-pm .x-bulbs li:nth-child(1) {
+  background: #e0483c;
+  transform: translateY(60px);
+}
+
+.x-pm .x-bulbs li:nth-child(2) {
+  background: #b9d43a;
+  transform: translateY(22px);
+}
+
+.x-pm .x-bulbs li:nth-child(3) {
+  background: #f4d23c;
+}
+
+.x-pm .x-bulbs li:nth-child(4) {
+  background: #9fd3e8;
+}
+
+.x-pm .x-bulbs li:nth-child(5) {
+  background: #2e9a54;
+  transform: translateY(22px);
+}
+
+.x-pm .x-bulbs li:nth-child(6) {
+  background: #f2a7b4;
+  transform: translateY(60px);
+}
+
+.x-pm .button-primary {
+  justify-self: start;
+  border-color: #121212;
+  border-radius: 999px;
+  background: #1f2f7a;
+  color: #fff;
+}
+
+.x-pm .button-primary:hover {
+  background: #121212;
+  color: #fff;
+}
+
+/* Annotations */
+.x-notes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  padding-block: var(--space-4);
+}
+
+.x-notes h2 {
+  font-size: 1.5rem;
+}
+
+.x-notes ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.x-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  padding-block: var(--space-4);
+}
+
+.x-compare a {
+  display: block;
+  border: 1px solid var(--color-line);
+  padding: var(--space-3);
+  text-decoration: none;
+}
+
+@media (width <= 760px) {
+  .x-hero,
+  .x-notes,
+  .x-compare {
+    grid-template-columns: 1fr;
+    padding: var(--space-3);
+  }
+
+  .x-hero {
+    min-height: 0;
+  }
+}

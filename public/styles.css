@@ -1,18 +1,19 @@
-/* Shared brand tokens. Change these after you agree on your brand direction.
+/* Common Thread brand tokens (BRAND-001, modernist direction).
+   Flat ink on warm paper with one bright "thread" accent, after the flat black
+   geometry of Edward McKnight Kauffer's 1934 drawing (V&A E.3770-2004).
    Both the storefront and the live style guide use this file. */
 :root {
-  --color-paper: #f6f5f0;
-  --color-ink: #171a18;
-  --color-muted: #5a615b;
-  --color-line: #d1d5cc;
-  --color-accent: #e3ef56;
-  --color-soft: #e8eae1;
+  --color-paper: #f3f0e7;
+  --color-ink: #121212;
+  --color-muted: #55534c;
+  --color-line: #cfc9ba;
+  --color-accent: #ff7a4d;
+  --color-soft: #e5dfcf;
   --color-white: #fff;
   --color-danger: #992e28;
   --font-body:
     system-ui, -apple-system, blinkmacsystemfont, "Segoe UI", sans-serif;
-  --font-display:
-    system-ui, -apple-system, blinkmacsystemfont, "Segoe UI", sans-serif;
+  --font-display: "Arial Black", "Helvetica Neue", arial, sans-serif;
   --font-mono: ui-monospace, sfmono-regular, consolas, monospace;
   --space-1: 0.5rem;
   --space-2: 1rem;
@@ -101,7 +102,7 @@ h1,
 h2,
 h3 {
   font-family: var(--font-display);
-  font-weight: 550;
+  font-weight: 900;
 }
 
 h1 {
@@ -1293,5 +1294,56 @@ legend {
   *::after {
     transition: none !important;
     animation: none !important;
+  }
+}
+
+/* BRAND-001 additions: the free styling tip (reciprocity) and campus note (unity). */
+.tip-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: var(--space-4);
+  padding-block: var(--space-6);
+  border-top: 1px solid var(--color-line);
+}
+
+.tip-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: tip;
+}
+
+.tip-list li {
+  counter-increment: tip;
+  border-top: 6px solid var(--color-ink);
+  padding-top: var(--space-2);
+}
+
+.tip-list li::before {
+  content: "0" counter(tip);
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.tip-list h3 {
+  margin: 0.3rem 0 0.4rem;
+}
+
+.campus-note {
+  margin-top: var(--space-3);
+  border-left: 6px solid var(--color-accent);
+  padding: 0.6rem 0 0.6rem var(--space-2);
+  font-weight: 650;
+}
+
+@media (width <= 760px) {
+  .tip-section,
+  .tip-list {
+    grid-template-columns: 1fr;
   }
 }

@@ -57,7 +57,32 @@ test("keyboard: the skip link reaches main and the size controls work without a 
   await expect(page.locator("#bag-count")).toHaveText("1");
 });
 
-for (const route of ["/", "/styleguide.html", "/studio.html"]) {
+test("integration: the storefront and live style guide share one logo file and stylesheet", async ({
+  page,
+}) => {
+  const assets = {};
+  for (const route of ["/", "/styleguide.html"]) {
+    await page.goto(route);
+    assets[route] = {
+      logo: await page.locator(".site-header img").getAttribute("src"),
+      css: await page
+        .locator('link[rel="stylesheet"]')
+        .first()
+        .getAttribute("href"),
+    };
+  }
+  expect(assets["/"].logo).toBe("assets/logo.svg");
+  expect(assets["/styleguide.html"]).toEqual(assets["/"]);
+});
+
+for (const route of [
+  "/",
+  "/styleguide.html",
+  "/studio.html",
+  "/explorations/index.html",
+  "/explorations/modernist.html",
+  "/explorations/postmodernist.html",
+]) {
   test(`page integrity and automated accessibility: ${route}`, async ({
     page,
   }) => {
