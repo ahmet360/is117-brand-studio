@@ -1,14 +1,22 @@
-/* Common Thread brand tokens (BRAND-001, modernist direction).
-   Flat ink on warm paper with one bright "thread" accent, after the flat black
-   geometry of Edward McKnight Kauffer's 1934 drawing (V&A E.3770-2004).
+/* Common Thread brand tokens (BRAND-001, postmodernist direction, Ahmet's pick).
+   Warm cream, a navy "dome", and mismatched bright dots that quote Martine
+   Bedin's 1981 Super lamp (V&A M.1-2011), with ink text for readability.
    Both the storefront and the live style guide use this file. */
 :root {
-  --color-paper: #f3f0e7;
+  --color-paper: #fff8ef;
   --color-ink: #121212;
   --color-muted: #55534c;
   --color-line: #cfc9ba;
-  --color-accent: #ff7a4d;
-  --color-soft: #e5dfcf;
+  --color-accent: #f4d23c;
+  --color-brand: #1f2f7a;
+  --dot-1: #e0483c;
+  --dot-2: #b9d43a;
+  --dot-3: #f4d23c;
+  --dot-4: #9fd3e8;
+  --dot-5: #2e9a54;
+  --dot-6: #f2a7b4;
+  --font-serif: georgia, "Times New Roman", serif;
+  --color-soft: #f6e9d6;
   --color-white: #fff;
   --color-danger: #992e28;
   --font-body:
@@ -453,13 +461,16 @@ legend {
 }
 
 .button-primary {
-  background: var(--color-ink);
-  color: var(--color-paper);
+  border-color: var(--color-brand);
+  border-radius: 999px;
+  background: var(--color-brand);
+  color: #fff;
 }
 
 .button-primary:hover {
-  background: var(--color-accent);
-  color: var(--color-ink);
+  border-color: var(--color-ink);
+  background: var(--color-ink);
+  color: #fff;
 }
 
 .button-secondary {
@@ -1345,5 +1356,131 @@ legend {
   .tip-section,
   .tip-list {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Postmodernist product stage: the shirt rides on a navy dome with toy wheels
+   and a row of mismatched dots, quoting Bedin's Super lamp. */
+.h1-serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.pm-stage {
+  overflow: hidden;
+}
+
+.pm-dome {
+  position: absolute;
+  inset: auto 8% 13%;
+  height: 52%;
+  border-radius: 999px 999px 0 0;
+  background: var(--color-brand);
+}
+
+.pm-wheel {
+  position: absolute;
+  bottom: 5%;
+  width: 15%;
+  aspect-ratio: 1;
+  border: 9px solid var(--color-ink);
+  border-radius: 50%;
+  background: #3b3b3b;
+}
+
+.pm-wheel-left {
+  left: 16%;
+}
+
+.pm-wheel-right {
+  right: 16%;
+}
+
+.pm-dots {
+  position: absolute;
+  inset: 12% 10% auto;
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pm-dots li {
+  width: clamp(18px, 3.2vw, 30px);
+  aspect-ratio: 1;
+  border: 3px solid var(--color-ink);
+  border-radius: 50%;
+}
+
+.pm-dots li:nth-child(1) {
+  background: var(--dot-1);
+  transform: translateY(60%);
+}
+
+.pm-dots li:nth-child(2) {
+  background: var(--dot-2);
+  transform: translateY(20%);
+}
+
+.pm-dots li:nth-child(3) {
+  background: var(--dot-3);
+}
+
+.pm-dots li:nth-child(4) {
+  background: var(--dot-4);
+}
+
+.pm-dots li:nth-child(5) {
+  background: var(--dot-5);
+  transform: translateY(20%);
+}
+
+.pm-dots li:nth-child(6) {
+  background: var(--dot-6);
+  transform: translateY(60%);
+}
+
+.pm-stage .shirt-image {
+  position: relative;
+  z-index: 1;
+}
+
+/* Learner review (Dec 14): on small screens the hero wasted space, pushing
+   the headline, price and size below the first screen. Compact it. */
+@media (width <= 760px) {
+  .starter-notice {
+    padding-block: 0.5rem;
+  }
+
+  .site-header {
+    min-height: 0;
+    padding-block: 0.8rem 0.6rem;
+  }
+
+  .product-section {
+    gap: 1rem;
+    padding-block: 0.75rem 2rem;
+  }
+
+  .product-visual .shirt-image {
+    max-height: 230px;
+  }
+
+  .product-visual .image-caption,
+  .product-visual .visual-label {
+    display: none;
+  }
+
+  .product-information h1 {
+    margin-top: 0.4rem;
+    font-size: clamp(2.4rem, 11vw, 3.2rem);
+    line-height: 1;
+  }
+
+  .product-intro {
+    margin-top: 0.8rem;
   }
 }

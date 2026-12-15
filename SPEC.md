@@ -36,7 +36,7 @@ The primary need guides the page. Give the secondary card one contrasting need t
 | Primary archetype: the brand's character | Everyperson: down to earth, on the visitor's side, no hype                 |
 | Three voice traits                       | Plain, friendly, honest                                                    |
 | One example line in this voice           | "Same shirt for class, a shift, or your own design."                       |
-| Learner's predicted audience effect      | Not yet evidenced                                                          |
+| Learner's predicted audience effect      | "They would buy something that's tailored to them." (Ahmet, Dec 14, 2026)  |
 
 ## Visual decision
 
@@ -49,11 +49,11 @@ A simple original SVG wordmark is enough. Show small-size and one-color presenta
 | Shared headline / support / action                | "One white tee. Your everyday." / "A plain white T-shirt at a student price. Wear it to class, to work, or as the blank for your own design." / "Choose your size"                                                                                          |
 | Modernist preview, reference, and annotations     | [public/explorations/modernist.html](public/explorations/modernist.html), after Edward McKnight Kauffer, drawing, 1934, V&A E.3770-2004 ([What was Modernism?](https://www.vam.ac.uk/articles/what-was-modernism)); image viewed Dec 14, 2026               |
 | Postmodernist preview, reference, and annotations | [public/explorations/postmodernist.html](public/explorations/postmodernist.html), after Martine Bedin, Super lamp prototype, 1981, V&A M.1-2011 ([What is Postmodernism?](https://www.vam.ac.uk/articles/what-is-postmodernism)); image viewed Dec 14, 2026 |
-| Chosen direction and reason                       | Modernist, applied as an AI proposal for the primary audience (price and action read in order). Ahmet's own choice and reason: not yet evidenced                                                                                                            |
+| Chosen direction and reason                       | Postmodernist, chosen by Ahmet on Dec 14, 2026 after reviewing both: "I would keep the postmodernist." Storefront switched from the earlier AI-proposed modernist default.                                                                                  |
 | Original SVG logo                                 | [public/assets/logo.svg](public/assets/logo.svg): thread loop + "common thread" + running-stitch underline, AI-drafted                                                                                                                                      |
 | Monochrome and small-size variants                | Same one-color file (#121212) at 200px in the header and 140px on the style guide                                                                                                                                                                           |
 | Logo review at actual use size                    | Agent viewed at 200px and 140px in Chrome: loop and stitch readable. Learner review pending                                                                                                                                                                 |
-| Shared palette, typography, spacing, and assets   | `public/styles.css` tokens: paper #f3f0e7, ink #121212, thread #ff7a4d, soft #e5dfcf, muted #55534c; Arial Black display; shared by storefront, style guide and explorations                                                                                |
+| Shared palette, typography, spacing, and assets   | `public/styles.css` tokens: cream #fff8ef, ink #121212, navy brand #1f2f7a, sun #f4d23c, six dot colors, soft #f6e9d6; Arial Black + Georgia italic display; shared by storefront, style guide and explorations                                             |
 
 ## Ethical persuasion
 
@@ -89,3 +89,11 @@ Write a short result and link only evidence that exists. A passing browser check
 ## Later
 
 No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perhaps a brand story, a supported fit guide, or richer demo-bag behavior. Agree its scope and add one new spec ID at that time.
+
+## Learner review — Dec 14, 2026
+
+- **Direction:** Ahmet kept the postmodernist hero. The storefront now uses the navy dome, toy wheels and mismatched dots, an italic-serif second headline line and navy pill buttons.
+- **Observation (his words):** "on smaller displays, the page isn't resized efficiently, so you end up wasting a lot of context for the user, for the brand."
+- **Change made:** at 375px the headline moved from 699px to 441px from the top (smaller product stage, hidden image labels, tighter header), so the price shows on the first screen.
+- **Checks:** `npm run check` passed, 17 browser tests. The dev-reload test now edits `white-shirt-cutout.svg`, the asset the storefront shows.
+- **Not yet evidenced:** Ahmet's explanation of what an actual test would catch; Ahmet's retry of the small-screen view.
